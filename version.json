@@ -1,8 +1,8 @@
 {
-  "latest_version": "2026.12.10.1",
+  "latest_version": "2026.12.10.2",
   "min_version": "2026.08.28",
-  "download_url": "https://github.com/dsa123345a-oss/singyu/releases/download/v2026.12.10.1/singyu_v2026.12.10.1.exe",
-  "notice": "프로그램 시작 시 사용자 확인 화면 개선",
-  "sha256": "f945d596888dc6572c139e599e34a94933734253e0b95adaf9e153444949f166",
-  "size": 33111125
+  "download_url": "https://github.com/dsa123345a-oss/singyu/releases/download/v2026.12.10.2/singyu_v2026.12.10.2.exe",
+  "notice": "프로그램 아이콘 변경",
+  "sha256": "9eb968d1e50950907a88eddaa1b008b1212dfc3e0f3c7f168dd82fbe5c81618a",
+  "size": 33187597
 }
