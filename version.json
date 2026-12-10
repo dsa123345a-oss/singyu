@@ -1,8 +1,10 @@
 {
-  "latest_version": "2026.12.10.2",
+  "latest_version": "2026.12.10.3",
   "min_version": "2026.08.28",
-  "download_url": "https://github.com/dsa123345a-oss/singyu/releases/download/v2026.12.10.2/singyu_v2026.12.10.2.exe",
-  "notice": "프로그램 아이콘 변경",
-  "sha256": "9eb968d1e50950907a88eddaa1b008b1212dfc3e0f3c7f168dd82fbe5c81618a",
-  "size": 33187597
+  "download_url": "https://github.com/dsa123345a-oss/singyu/releases/download/v2026.12.10.3/singyu_v2026.12.10.3.exe",
+  "notice": "프로그램 보호 및 업데이트 안정성 개선",
+  "sha256": "86d835875949dd744ac76ad6ad5c5ed2bcea999c0fb74cbadb2b6df90bbcabf7",
+  "size": 37707088,
+  "signing_key": "work-apps-20261210",
+  "signature": "1vbFJCsfPVXP3wqNncuBtgHxs1AVCfKncOx2CwVnRRSdH1RPMSJxlkSVkvH+exoY5yB3ZxR/X4HrtprF8oE+AQ=="
 }
