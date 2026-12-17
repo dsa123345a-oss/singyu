@@ -1,10 +1,10 @@
 {
-  "latest_version": "2026.12.15.1",
+  "latest_version": "2026.12.17.1",
   "min_version": "2026.08.28",
-  "download_url": "https://github.com/dsa123345a-oss/singyu/releases/download/v2026.12.15.1/singyu_v2026.12.15.1.exe",
-  "notice": "단위별 수량 반올림 및 소수점 표시 개선",
-  "sha256": "136928692449c5a2bb222e6388c9016db8fac70a53bf161bb8d3b3e406e4f5c1",
-  "size": 41462253,
+  "download_url": "https://github.com/dsa123345a-oss/singyu/releases/download/v2026.12.17.1/singyu_v2026.12.17.1.exe",
+  "notice": "수량산출서 생성 및 저장 안정화",
+  "sha256": "73af94907f89df499a4e7e72a01cf9c57e2be30555ac822721777f1b676ff0ae",
+  "size": 41474694,
   "signing_key": "work-apps-20261210",
-  "signature": "01q7vNGGLg1HmPrJL/zqadXBgUkAoxhT7ZyJTZGRJDd+47MnXYOJ5qOZ+gu2j1qn0NavZIdpjaDreCBQl8tRCw=="
+  "signature": "suhd24ZpgLtdOKBT4DcNKgXgGwJACuBpCoRuuxIRA+1RWH7AnZPWsGPtQ0DfHmSk3l6AjVtxfkfqp/YRBvjAAA=="
 }
