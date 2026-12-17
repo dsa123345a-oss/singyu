@@ -1,10 +1,10 @@
 {
-  "latest_version": "2026.12.17.1",
+  "latest_version": "2026.12.17.2",
   "min_version": "2026.08.28",
-  "download_url": "https://github.com/dsa123345a-oss/singyu/releases/download/v2026.12.17.1/singyu_v2026.12.17.1.exe",
-  "notice": "수량산출서 생성 및 저장 안정화",
-  "sha256": "73af94907f89df499a4e7e72a01cf9c57e2be30555ac822721777f1b676ff0ae",
-  "size": 41474694,
+  "download_url": "https://github.com/dsa123345a-oss/singyu/releases/download/v2026.12.17.2/singyu_v2026.12.17.2.exe",
+  "notice": "한 PC에서 업무 프로그램 5종의 PC 코드를 공유합니다. 승인 및 중지 권한은 프로그램별로 유지됩니다.",
+  "sha256": "c0a58f9953bf82e86c51603e58cdc81a9287353394014d439e453ba3f5f743a9",
+  "size": 38680177,
   "signing_key": "work-apps-20261210",
-  "signature": "suhd24ZpgLtdOKBT4DcNKgXgGwJACuBpCoRuuxIRA+1RWH7AnZPWsGPtQ0DfHmSk3l6AjVtxfkfqp/YRBvjAAA=="
+  "signature": "+Fhb5ZQM80/9SoNmNojjYuEDUDHgawJ7anOq/Xk5kqB9gmT/rhw6obug998uFQQpedQxQ6mrkaDmC6ecez62CQ=="
 }
